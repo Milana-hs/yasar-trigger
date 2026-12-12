@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+# Contains the files that will be committed to the target repo - never publish
+functions/_lib/payload.generated.js

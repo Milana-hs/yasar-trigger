@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local dev; for production set each with `wrangler pages secret put NAME`.
+PASSWORD_HASH=      # output of: npm run hash-password
+SESSION_SECRET=     # 32+ random characters
+EXECUTION_MODE=dry-run   # mock | dry-run | live  (anything else is treated as dry-run)
+GITHUB_TOKEN=       # fine-grained PAT, Contents: read & write on the target repo only
+# TARGET_REPO=DivinaMiracline/study-planner-app
+# TARGET_BRANCH=main

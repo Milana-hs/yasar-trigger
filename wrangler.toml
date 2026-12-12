@@ -1,0 +1,16 @@
+name = "gitguard"
+compatibility_date = "2026-10-01"
+pages_build_output_dir = "public"
+
+[vars]
+# mock | dry-run | live. Only "live" writes to GitHub. Flip it deliberately, per environment.
+EXECUTION_MODE = "dry-run"
+# TARGET_REPO = "DivinaMiracline/study-planner-app"
+# TARGET_BRANCH = "main"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gitguard"
+# Local dev works with this placeholder. Replace with the id printed by:  wrangler d1 create gitguard
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

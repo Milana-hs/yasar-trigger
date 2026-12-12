@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a0c10">
+  <title>GitGuard</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body data-mode="demo">
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><span class="mark" aria-hidden="true"></span><span>GitGuard</span></div>
+      <div class="top-right"><span class="pill warn" id="modePill">Demo</span></div>
+    </header>
+
+    <div id="app" class="stack" hidden>
+      <div class="stack">
+        <section class="card repo" aria-label="Repository">
+          <p class="eyebrow">Repository</p>
+          <dl>
+            <dt>Repo</dt><dd id="repoName">-</dd>
+            <dt>Branch</dt><dd id="repoBranch">-</dd>
+            <dt>Status</dt><dd><span class="dot" aria-hidden="true"></span>Connected</dd>
+          </dl>
+        </section>
+
+        <section class="card panel" id="panel" data-state="idle" aria-label="Operation">
+          <p class="eyebrow" id="stateLabel">Ready</p>
+          <div class="ring">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="track" cx="60" cy="60" r="54"></circle>
+              <circle class="bar" id="bar" cx="60" cy="60" r="54"></circle>
+            </svg>
+            <div class="ring-num" id="num" aria-hidden="true">10</div>
+          </div>
+          <p class="message" id="message" role="status" aria-live="polite"></p>
+          <div class="actions">
+            <button class="primary" id="start" type="button">Push Code</button>
+            <button class="danger" id="cancel" type="button" hidden>Cancel push</button>
+          </div>
+        </section>
+
+        <section class="card history" aria-label="Recent activity">
+          <p class="eyebrow">Recent activity</p>
+          <ul id="history"></ul>
+          <p class="empty" id="historyEmpty">No operations yet.</p>
+        </section>
+      </div>
+    </div>
+
+    <p class="foot">Demo mode. Nothing on this page is ever sent anywhere.</p>
+  </main>
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>

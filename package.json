@@ -1,0 +1,20 @@
+{
+  "name": "gitguard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Delayed Git operation controller with a server-owned 10 second cancellation window",
+  "scripts": {
+    "sync-payload": "node scripts/sync-payload.mjs",
+    "hash-password": "node scripts/hash-password.mjs",
+    "verify-setup": "node scripts/verify-setup.mjs",
+    "db:local": "wrangler d1 migrations apply gitguard --local",
+    "db:remote": "wrangler d1 migrations apply gitguard --remote",
+    "dev": "npm run sync-payload && npm run db:local && wrangler pages dev",
+    "deploy": "npm run sync-payload && wrangler pages deploy",
+    "test": "node --test --no-warnings \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.152.0"
+  }
+}

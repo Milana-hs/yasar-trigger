@@ -1,0 +1,13 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'
+
+/trigger
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/trigger/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
